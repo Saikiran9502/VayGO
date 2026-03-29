@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VayGo | Enterprise Smart Commute System v1.0
 
 ![VayGo Enterprise Banner](file:///C:/Users/gudep/.gemini/antigravity/brain/72536b38-3316-4521-84a0-e02bb95a97d5/dashboard_profile_and_map_1774769191019.png)
@@ -45,3 +46,6 @@ VayGo/
 ---
 
 Developed for **Enterprise Smart Commute** | v1.0 Production Release
+=======
+# VayGO
+>>>>>>> 21af45cfa03e75a814f1d8c64b89ed0f62cd6882
